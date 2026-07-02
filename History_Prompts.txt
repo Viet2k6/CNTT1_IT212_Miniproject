@@ -1,0 +1,126 @@
+# Prompt 01 - Phân tích yêu cầu nghiệp vụ
+Vai trò: Bạn là một Senior Business Analyst kiêm System Architect với hơn 15 năm kinh nghiệm trong lĩnh vực phân tích nghiệp vụ và thiết kế hệ thống quản lý khách sạn.
+Bối cảnh: Tôi đang xây dựng hệ thống Hotel Management System dành cho chuỗi khách sạn và resort. Hệ thống cần hỗ trợ hoạt động quản lý từ khi khách hàng đặt phòng đến khi trả phòng và thanh toán.
+Nhiệm vụ: Hãy phân tích:
+1. Mục tiêu của hệ thống.
+2. Phạm vi dự án.
+3. Các vấn đề mà hệ thống cần giải quyết.
+4. Giá trị mang lại cho doanh nghiệp.
+5. Các giả định và giới hạn của hệ thống.
+Yêu cầu:
+- Chỉ phân tích nghiệp vụ.
+- Không thiết kế cơ sở dữ liệu.
+- Không tạo sơ đồ.
+- Trình bày rõ ràng bằng Markdown.
+
+# PROMPT 02 - XÁC ĐỊNH ACTORS, MODULES VÀ USER STORIES
+Dựa trên kết quả phân tích ở bước trước, hãy xác định các thành phần chính của hệ thống.
+Yêu cầu:
+1. Xác định tối thiểu 3 Actors của hệ thống.
+2. Xác định tối thiểu 3 Module cốt lõi.
+3. Viết User Stories cho từng Actor theo mẫu:
+As a <Actor>,
+I want <Goal>,
+So that <Benefit>.
+Trình bày kết quả bằng bảng rõ ràng.
+
+# PROMPT 03 - XÂY DỰNG FUNCTIONAL REQUIREMENTS
+Dựa trên các Actors và Modules đã xác định, hãy xây dựng danh sách Functional Requirements cho hệ thống.
+Mỗi chức năng cần có:
+- ID
+- Tên chức năng
+- Mô tả chức năng
+- Actor sử dụng
+Đảm bảo bao quát đầy đủ các nghiệp vụ như:
+- Quản lý phòng
+- Đặt phòng
+- Check-in
+- Check-out
+- Thanh toán
+- Quản lý khách hàng
+- Quản lý nhân viên
+- Báo cáo thống kê
+Trình bày bằng bảng.
+
+# PROMPT 04 - XÂY DỰNG NON-FUNCTIONAL REQUIREMENTS
+Tiếp tục dựa trên các yêu cầu đã phân tích.
+Hãy xây dựng danh sách Non-functional Requirements của hệ thống.
+Bao gồm tối thiểu các nhóm sau:
+- Performance
+- Security
+- Reliability
+- Availability
+- Scalability
+- Maintainability
+- Backup & Recovery
+- Audit Log
+Giải thích ngắn gọn từng yêu cầu và trình bày dưới dạng bảng.
+
+# PROMPT 05 - THIẾT KẾ USE CASE DIAGRAM
+Dựa trên toàn bộ yêu cầu đã xây dựng.
+Hãy:
+- Liệt kê đầy đủ các Use Cases.
+- Xác định Actor thực hiện từng Use Case.
+- Sinh Use Case Diagram bằng Mermaid.
+Đảm bảo sơ đồ phản ánh đầy đủ các nghiệp vụ của hệ thống và không bỏ sót Actor hoặc chức năng quan trọng.
+
+# PROMPT 06 - KIỂM TRA VÀ CẢI TIẾN USE CASE
+Hãy xem xét lại Use Case Diagram vừa tạo.
+Kiểm tra các nội dung sau:
+- Có Use Case nào còn thiếu không?
+- Có Actor nào chưa được mô tả đầy đủ không?
+- Có chức năng nào nên tách thành Use Case riêng không?
+- Có nên bổ sung quan hệ include hoặc extend không?
+Nếu phát hiện điểm chưa hợp lý thì:
+- Giải thích ngắn gọn nguyên nhân.
+- Cập nhật lại Use Case Diagram.
+- Sinh lại mã Mermaid hoàn chỉnh.
+
+# PROMPT 07 - THIẾT KẾ ERD
+Dựa trên toàn bộ nghiệp vụ của hệ thống.
+Hãy thiết kế cơ sở dữ liệu cho Hotel Management System.
+Bao gồm:
+- Danh sách các bảng
+- Các thuộc tính
+- Primary Key
+- Foreign Key
+Sau đó sinh ER Diagram bằng Mermaid.
+Không cần tạo câu lệnh SQL.
+
+# PROMPT 08 - RÀ SOÁT VÀ HOÀN THIỆN ERD
+Hãy đóng vai Database Architect và đánh giá lại ERD vừa tạo.
+Kiểm tra các nội dung sau:
+- Có bảng nào còn thiếu không?
+- Có thuộc tính nào nên bổ sung không?
+- Quan hệ giữa các bảng đã hợp lý chưa?
+- Có cần bổ sung trạng thái Booking không?
+- Có cần bổ sung Payment Method không?
+- Thiết kế đã đảm bảo chuẩn hóa dữ liệu chưa?
+Nếu có điểm chưa hợp lý thì:
+- Giải thích lý do.
+- Cập nhật lại ERD.
+- Sinh lại Mermaid Diagram hoàn chỉnh.
+
+# PROMPT 09 - TỔNG HỢP THÀNH TÀI LIỆU SRS
+Dựa trên toàn bộ kết quả từ các bước trước, hãy tổng hợp thành một tài liệu Software Requirements Specification (SRS) hoàn chỉnh.
+Tài liệu cần bao gồm:
+1. Introduction
+2. Project Overview
+3. Business Objectives
+4. Project Scope
+5. Actors
+6. Core Modules
+7. Functional Requirements
+8. Non-functional Requirements
+9. User Stories
+10. Use Case Diagram
+11. ER Diagram
+12. Assumptions
+13. Future Enhancements
+Yêu cầu:
+- Trình bày theo chuẩn tài liệu SRS.
+- Văn phong chuyên nghiệp.
+- Không thêm các câu như:
+  "Here is your document..."
+  "I hope this helps..."
+- Xuất kết quả bằng Markdown để tôi dễ chuyển sang Word và PDF.
